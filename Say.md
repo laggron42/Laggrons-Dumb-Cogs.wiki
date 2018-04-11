@@ -45,8 +45,8 @@ Same as above command, except it will delete your message that triggered the com
 
 **Description:**
 
-Speak as the bot through DM in a channel. He will send any message from the channel and what you send him in DM will be sent by the bot. Useful if your bot is slow to delete your message using `!sayd`.
+Speak as the bot in a channel through DM. He will send any message from the channel and what you send him in DM will be sent in the channel. Useful if your bot is slow to delete your message using `!sayd`.
 
 **Arguments:**
 
-`[#channel]` The channel where the interaction starts. Can be global and not server-wide if used in DM. You may use the ID to make sure it will send in the good channel.
+`[#channel]` The channel where the interaction starts. Can be global and not server-wide if used in DM. You may use the ID to make sure it will get send in the good channel.
