@@ -1,0 +1,10 @@
+Welcome to the Laggron's Dumb Cogs wiki! 
+![](https://i.imgur.com/F2Sern1.jpg)
+
+This is where you will find guides for using my cogs. Get useful links at the right of this page.
+
+Stay tuned about the cogs by joining the [Discord server](https://discord.gg/WsTGeQM).
+
+# Cog guides
+
+- [Say](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/Say)
