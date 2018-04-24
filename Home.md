@@ -5,6 +5,10 @@ This is where you will find guides for using my cogs. Get useful links at the ri
 
 Stay tuned about the cogs by joining the [Discord server](https://discord.gg/WsTGeQM).
 
-# Cog guides
+## Cog guides
 
 - [Say](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/Say)
+
+## API
+
+If it exists, you can interact with the cog easily from another cog.
