@@ -13,4 +13,4 @@ Stay tuned about the cogs by joining the [Discord server](https://discord.gg/WsT
 
 ## API
 
-If it exists, you can interact with the cog easily from another cog.
+If it exists, you can easily interact with the cog from another cog.
