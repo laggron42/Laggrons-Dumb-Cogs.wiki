@@ -1,3 +1,5 @@
+## How to read cog guides
+
 `!` is considered as your prefix. Replace it with your own.
 
 `<argument>` means that the argument is **needed** for the command, and won't work without it.
