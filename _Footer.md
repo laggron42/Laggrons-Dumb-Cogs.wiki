@@ -2,7 +2,7 @@
 
 `!` is considered as your prefix. Replace it with your own.
 
-`<argument>` means that the argument is **needed** for the command, and won't work without it.
+`<argument>` means that the argument is **needed** for the command which won't work without it.
 
 `[argument]` means that the argument is optional. It can be specified or not.
 
