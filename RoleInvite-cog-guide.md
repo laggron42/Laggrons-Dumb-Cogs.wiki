@@ -1,5 +1,3 @@
-# RoleInvite cog guide
-
 This cog creates an autorole system for your server. The roles given depends on the invite the new member used. Here are all of the commands available for now:
 
 ## roleset
