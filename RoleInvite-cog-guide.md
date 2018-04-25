@@ -22,9 +22,9 @@ Create a new link between the invite and the role. The autorole system will give
 
 **Arguments:**
 
-`<invite>` The invite that will be linked to the autorole system. Can be the URL (https://discord.gg/example) or the code (example).
+`<invite>` The invite that will be linked to the autorole system. Can be the URL (https://discord.gg/example) or the code (example). If you specify `main` instead of an invite, the roles will be linked to the default autorole (unknown invite used).
 
-`<role>` The role to link to the invite. More roes can be added by typing the command again. **Give the exact role name or ID to make it work**.
+`<role>` The role to link to the invite. More roles can be added by typing the command again. **Give the exact role name or ID to make it work**.
 
 If the help message shows, that means that one of the needed arguments is wrong (verify the invite and the role name).
 
@@ -40,7 +40,7 @@ Remove one role from the invite links, or the invite itself from the autorole sy
 
 **Arguments:**
 
-`<invite>` The invite that will be edited.
+`<invite>` The invite that will be edited. You can specify `main` to edit the default autorole.
 
 `[role]` The role to remove from the invite links. If not provided, the invite link will be removed from the autorole system.
 
