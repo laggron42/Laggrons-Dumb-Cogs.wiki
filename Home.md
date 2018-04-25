@@ -1,5 +1,5 @@
 Welcome to the Laggron's Dumb Cogs wiki! 
-![](https://i.imgur.com/F2Sern1.jpg)
+![](https://i.imgur.com/NBrHMj1.png)
 
 This is where you will find guides for using my cogs. Get useful links at the right of this page. Click on the `Pages` button at the top right hand corner to see all guides.
 
