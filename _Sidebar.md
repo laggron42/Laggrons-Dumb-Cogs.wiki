@@ -1,3 +1,5 @@
+> [Go back to home page](https://github.com/retke/Laggrons-Dumb-Cogs/wiki)
+
 # Useful links
 
 ## Bug, suggestion, question or problem?
