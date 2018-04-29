@@ -9,7 +9,7 @@ Stay tuned about the cogs by joining the [Discord server](https://discord.gg/WsT
 
 - [Say](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/Say)
 
-- [RoleInvite](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/Roleinvite)
+- [RoleInvite](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/RoleInvite-cog-guide)
 
 ## API
 
