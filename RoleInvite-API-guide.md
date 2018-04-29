@@ -7,6 +7,7 @@ This is needed to use RoleInvite's functions. First, call the RoleInvite cog.
 ```Py
 cog = Client.get_cog('RoleInvite')
 ```
+> Note: `Client` is usually defined as `self.bot` in Red-DiscordBot
 
 Now check if you successfully got it. It should return something like this
 ```Py
