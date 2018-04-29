@@ -7,7 +7,7 @@ Stay tuned about the cogs by joining the [Discord server](https://discord.gg/WsT
 
 ## Cog guides
 
-- [Say](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/Say)
+- [Say](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/Say-cog-guide)
 
 - [RoleInvite](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/RoleInvite-cog-guide)
 
