@@ -11,6 +11,10 @@ Stay tuned about the cogs by joining the [Discord server](https://discord.gg/WsT
 
 - [RoleInvite](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/RoleInvite-cog-guide)
 
+## Frequently asked question (FAQ)
+
+Work in progress
+
 ## API
 
 If it exists, you can easily interact with the cog from another cog.
