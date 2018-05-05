@@ -9,7 +9,7 @@ Stay tuned about the cogs by joining the [Discord server](https://discord.gg/WsT
 
 - [Say](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/Say-cog-guide) - release 1.0
 
-- [RoleInvite](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/RoleInvite-cog-guide) - beta 2b
+- [RoleInvite](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/RoleInvite-cog-guide) - beta 2c
 
 ## Frequently asked questions (FAQ)
 
@@ -19,4 +19,4 @@ Work in progress
 
 If it exists, you can easily interact with the cog from another cog.
 
-- [RoleInvite](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/RoleInvite-API-guide) - beta 2b
+- [RoleInvite](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/RoleInvite-API-guide) - beta 2c
