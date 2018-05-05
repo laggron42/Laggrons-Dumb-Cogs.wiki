@@ -13,7 +13,7 @@ Stay tuned about the cogs by joining the [Discord server](https://discord.gg/WsT
 
 ## Frequently asked questions (FAQ)
 
-Work in progress
+- [RoleInvite](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/RoleInvite-FAQ)
 
 ## API
 
