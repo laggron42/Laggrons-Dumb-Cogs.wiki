@@ -46,7 +46,7 @@ Remove one role from the invite links, or the invite itself from the autorole sy
 
 **Arguments:**
 
-`<invite>` The invite that will be edited. You can specify `main` or `default` to edit the main/default autorole.
+`<invite>` The invite that will be edited. You can also specify `main` or `default` to edit the main/default autorole.
 
 `[role]` The role to remove from the invite links. If not provided, the invite link will be removed from the autorole system.
 
