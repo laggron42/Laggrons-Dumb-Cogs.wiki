@@ -1,3 +1,5 @@
+*Beta 2b*
+
 This cog creates an autorole system for your server. The roles given depends on the invite the new member used. Here are all of the commands available for now:
 
 ## roleset
@@ -20,9 +22,13 @@ Main command used for setting up the cog.
 
 Create a new link between the invite and the role. The autorole system will give the role to the new member **only if he joined using that invite**. You can add more roles to the link by typing the command with the same invite and the role to add.
 
+If you give `main` instead of a discord invite, you will link roles to the main autorole (the roles will be given to the new member if he joined with an unlinked invite)
+
+If you give `default` instead of a discord invite, you will link roles to the default autorole (the roles will be always given to the new member regardless of the invite used)
+
 **Arguments:**
 
-`<invite>` The invite that will be linked to the autorole system. Can be the URL (https://discord.gg/example) or the code (example). If you specify `main` instead of an invite, the roles will be linked to the default autorole (unknown invite used).
+`<invite>` The invite that will be linked to the autorole system. Can be the URL (https://discord.gg/example) or the code (example). If you specify `main` instead of an invite, the roles will be linked to the main autorole (unknown invite used). If you specify `default` instead of an invite, the roles will be linked to the default autorole (roles always given).
 
 `<role>` The role to link to the invite. More roles can be added by typing the command again. **Give the exact role name or ID to make it work**.
 
@@ -40,7 +46,7 @@ Remove one role from the invite links, or the invite itself from the autorole sy
 
 **Arguments:**
 
-`<invite>` The invite that will be edited. You can specify `main` to edit the default autorole.
+`<invite>` The invite that will be edited. You can specify `main` or `default` to edit the main/default autorole.
 
 `[role]` The role to remove from the invite links. If not provided, the invite link will be removed from the autorole system.
 
