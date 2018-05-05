@@ -13,6 +13,8 @@ Stay tuned about the cogs by joining the [Discord server](https://discord.gg/WsT
 
 ## Frequently asked questions (FAQ)
 
+- [Say](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/Say-FAQ)
+
 - [RoleInvite](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/RoleInvite-FAQ)
 
 ## API
