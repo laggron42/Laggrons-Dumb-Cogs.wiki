@@ -1,6 +1,12 @@
 *Beta 2c*
 
-This cog creates an autorole system for your server. The roles given depends on the invite the new member used. Here are all of the commands available for now:
+This cog creates an autorole system for your server. The roles given depends on the invite the new member used.
+
+There are 3 different types of autoroles with this cog. The first one is "default". It will add a list of roles to any new member, like the others does. The second one are the invite links. You can link an invite to a list of roles, so members that joined with that invite will get the list of roles (in addition to the default role list). That is the purpose of this cog. The third list is "main". If an user joined with an invite not linked to any roles, he will get the list of roles assigned to "main". Here's a diagram:
+
+![](https://github.com/retke/Laggrons-Dumb-Cogs/blob/master/.github/RESSOURCES/FLOWCHARTS/RoleInvite.png)
+
+Here are all of the commands available for now:
 
 ## roleset
 
