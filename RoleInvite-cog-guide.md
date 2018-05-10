@@ -38,7 +38,7 @@ If you give `default` instead of a discord invite, you will link roles to the de
 
 `<role>` The role to link to the invite. More roles can be added by typing the command again. **Give the exact role name or ID to make it work**.
 
-If the help message shows, that means that one of the needed arguments is wrong (verify the invite and the role name).
+If the help message shows, that means that the role argument is wrong (verify the role name).
 
 ## roleset remove
 
