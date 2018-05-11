@@ -19,7 +19,7 @@ Stay tuned about the cogs by joining the [Discord server](https://discord.gg/WsT
 
 - [RoleInvite](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/RoleInvite-cog-guide) - beta 2c
 
-- [InstantCommands](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/InstantCommands-cog-guide) - indev
+- [InstantCommands](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/InstantCommands-cog-guide) - beta 1
 
 ## Frequently asked questions (FAQ)
 
