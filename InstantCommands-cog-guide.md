@@ -32,7 +32,7 @@ It works almost like normal cogs commands, except that **you do not need to pass
 
 **Example:**
 
-![](https://github.com/retke/Laggrons-Dumb-Cogs/blob/master/.github/RESSOURCES/EXAMPLES/InstantCommands-example1.png)
+![](https://github.com/retke/Laggrons-Dumb-Cogs/blob/master/.github/RESSOURCES/EXAMPLES/InstantCommands-example.png)
 
 ## instantcmd delete
 
