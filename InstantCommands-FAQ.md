@@ -1,0 +1,1 @@
+I'm waiting for question before writing... frequently asked questions. Ask them on the discord server!
