@@ -5,6 +5,14 @@ This is where you will find guides for using my cogs. Get useful links at the ri
 
 Stay tuned about the cogs by joining the [Discord server](https://discord.gg/WsTGeQM).
 
+## Install the cogs on your bot
+
+1. Load the downloader cog: `[p]load downloader`
+
+2. Install the repo: `[p]repo add Laggrons-Dumb-Cogs https://github.com/retke/Laggrons-Dumb-Cogs/ v3`
+
+3. Install a cog: `[p]cog install Laggrons-Dumb-Cogs <cog name>`
+
 ## Cog guides
 
 - [Say](https://github.com/retke/Laggrons-Dumb-Cogs/wiki/Say-cog-guide) - release 1.1
