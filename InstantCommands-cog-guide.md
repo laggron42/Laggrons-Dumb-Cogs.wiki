@@ -1,4 +1,4 @@
-*indev*
+*beta 1*
 
 This cog allow the bot owner to create a command directly from discord, without writing a whole new cog.
 
@@ -28,7 +28,7 @@ Main command used for setting up the cog.
 
 Create a new command from a code snippet. You will be asked to post your code in a message. 
 
-It works almost like normal cogs commands, except that **you do not need to pass `self`**. You will be able to use the bot object using `ctx.bot`. **You shall only include one function without anything else outside** (no values outside of the function).
+It works almost like normal cogs commands, except that **you do not need to pass `self`**. You will be able to use the bot object using `ctx.bot`. **You shall only include one function without anything else outside** (no values outside the function).
 
 **Example:**
 
