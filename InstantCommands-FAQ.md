@@ -25,7 +25,7 @@ async def command(ctx):
 
 ## The bot tells me I gave more than one function, which is false
 
-The bot, when getting your function, register the defined values, execute your code, then get the new defined value. If there is one value, that means that you put two functions or some code outside of the function (value, import, ...)
+The bot, when getting your function, register the defined values, execute your code, then get the new defined value. If there is more than one value, that means that you put two functions or some code outside of the function (value, import, ...)
 
 ## How can I import a module without problem?
 
