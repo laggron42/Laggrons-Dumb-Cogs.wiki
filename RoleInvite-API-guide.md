@@ -45,7 +45,7 @@ Add an invite link to the autorole system.
 **Example:**
 
 ```Py
->>> await api.add_invite(ctx.guild, [987654321234567890, 123456789876543210], 'https://discord.gg/example')
+>>> await api.add_invite(ctx.guild, 'https://discord.gg/example', [987654321234567890, 123456789876543210])
 # Add two roles to the invite links. Link the invite to the autorole system if it wasn't
 ```
 
