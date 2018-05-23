@@ -1,6 +1,8 @@
 Welcome to the Laggron's Dumb Cogs wiki! 
 ![](https://i.imgur.com/NBrHMj1.png)
 
+**Warning:** The Github wiki is deprecated and moving to [ReadTheDocs](https://laggrons-dumb-cogs.readthedocs.io/)
+
 This is where you will find guides for using my cogs. Get useful links at the right of this page. Click on the `Pages` button at the top right hand corner to see all guides.
 
 Stay tuned about the cogs by joining the [Discord server](https://discord.gg/WsTGeQM).
